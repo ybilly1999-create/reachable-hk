@@ -1,0 +1,2 @@
+hak.json: Hong Kong Hakka romanisation dictionary derived from HKILANG TTS (https://github.com/hkilang/TTS), MIT License, (c) 香港本土語言保育協會 Hong Kong Indigenous Languages Preservation Association.
+voice/hak/*.mp3: generated with the HKILANG TTS service (https://hkilang.github.io/TTS/). Machine-generated; to be checked by native Hakka speakers.
